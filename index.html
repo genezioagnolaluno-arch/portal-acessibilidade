@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Algoritmos | Engenharia Mecânica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .code-block { background-color: #1e1e1e; color: #d4d4d4; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-md fixed w-full z-10 top-0 left-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-blue-600"><i class="fa-solid fa-laptop-code mr-2"></i>Algoritmos Mecânica</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-gray-600 hover:text-blue-600 transition">Início</a>
+                    <a href="#atividades" class="text-gray-600 hover:text-blue-600 transition">Atividades</a>
+                    <a href="#sobre" class="text-gray-600 hover:text-blue-600 transition">Sobre</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="pt-32 pb-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Repositório Acadêmico de Algoritmos</h1>
+            <p class="text-lg md:text-xl text-blue-100 mb-8">Soluções computacionais, modelagens térmicas, estruturais e análises críticas desenvolvidas ao longo da disciplina.</p>
+            <a href="#atividades" class="bg-white text-blue-600 font-semibold px-6 py-3 rounded-lg shadow-lg hover:bg-blue-50 transition"><i class="fa-solid fa-folder-open mr-2"></i>Ver Atividades</a>
+        </div>
+    </header>
+
+    <main id="atividades" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Projetos & Atividades Desenvolvidas</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-blue-500 mb-4 text-2xl"><i class="fa-solid fa-temperature-half"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Resfriamento Líquido Inteligente</h3>
+                    <p class="text-gray-600 text-sm mb-4">Modelagem matemática exponencial e dashboard interativo em Streamlit para simulação térmica de CPU, GPU e fluidos em PCs Gamer/Industriais.</p>
+                    <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2.5 py-0.5 rounded-full font-medium">Python & Streamlit</span>
+                </div>
+                <div class="bg-gray-50 px-6 py-4 border-t border-gray-100">
+                    <button onclick="toggleModal('modal-resfriamento')" class="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
+                        Ler detalhes e código <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-green-500 mb-4 text-2xl"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Análise de Treliças Isostáticas</h3>
+                    <p class="text-gray-600 text-sm mb-4">Cálculo estrutural clássico e resolução de sistemas lineares usando o método manual de Gauss-Jordan, com mapas de calor para tração e compressão.</p>
+                    <span class="inline-block bg-green-100 text-green-800 text-xs px-2.5 py-0.5 rounded-full font-medium">Matplotlib & Numpy</span>
+                </div>
+                <div class="bg-gray-50 px-6 py-4 border-t border-gray-100">
+                    <button onclick="toggleModal('modal-trelicas')" class="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
+                        Ler detalhes e código <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-cyan-500 mb-4 text-2xl"><i class="fa-solid fa-droplet"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Gestão de Abastecimento Hídrico</h3>
+                    <p class="text-gray-600 text-sm mb-4">Simulador de autonomia, perdas em tubulações e custos diários de bombeamento por bairro, com geração automática de relatórios executivos.</p>
+                    <span class="inline-block bg-cyan-100 text-cyan-800 text-xs px-2.5 py-0.5 rounded-full font-medium">Pandas & Python-Docx</span>
+                </div>
+                <div class="bg-gray-50 px-6 py-4 border-t border-gray-100">
+                    <button onclick="toggleModal('modal-agua')" class="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
+                        Ler detalhes e código <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-purple-500 mb-4 text-2xl"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Avaliação de LLMs e Código</h3>
+                    <p class="text-gray-600 text-sm mb-4">Estudo crítico focado em Engenharia de Software sobre a modularidade, legibilidade e corretude de algoritmos gerados por IA (GPT, Claude, Copilot).</p>
+                    <span class="inline-block bg-purple-100 text-purple-800 text-xs px-2.5 py-0.5 rounded-full font-medium">Análise Crítica</span>
+                </div>
+                <div class="bg-gray-50 px-6 py-4 border-t border-gray-100">
+                    <button onclick="toggleModal('modal-llm')" class="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
+                        Ler detalhes e código <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-xl transition flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-orange-500 mb-4 text-2xl"><i class="fa-solid fa-eye"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Acessibilidade e Tradução</h3>
+                    <p class="text-gray-600 text-sm mb-4">Desenvolvimento de soluções de acessibilidade incluindo widgets de leitura em voz alta personalizável e tradução dinâmica de portais baseados na linguagem do dispositivo.</p>
+                    <span class="inline-block bg-orange-100 text-orange-800 text-xs px-2.5 py-0.5 rounded-full font-medium">Web Development</span>
+                </div>
+                <div class="bg-gray-50 px-6 py-4 border-t border-gray-100">
+                    <button onclick="toggleModal('modal-acessibilidade')" class="text-blue-600 hover:text-blue-800 font-medium text-sm flex items-center">
+                        Ler detalhes e código <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section id="sobre" class="bg-white border-t border-gray-200 py-16">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Sobre o Portfólio</h2>
+            <p class="text-gray-600 leading-relaxed">Este espaço reúne as atividades práticas, códigos e estudos desenvolvidos na disciplina de Introdução a Algoritmos, demonstrando a aplicação direta da programação na resolução de problemas complexos de Engenharia.</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm">
+        <p>&copy; 2026 Portfólio de Algoritmos. Inspirado no modelo Algoritmos4All.</p>
+    </footer>
+
+    <div id="modal-resfriamento" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 overflow-y-auto flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-3xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 relative">
+            <button onclick="toggleModal('modal-resfriamento')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4"><i class="fa-solid fa-temperature-half text-blue-500 mr-2"></i>Sistema Inteligente de Resfriamento</h3>
+            <div class="prose max-w-none text-gray-600 text-sm space-y-4">
+                <p><strong>Descrição do Problema:</strong> Componentes eletrônicos de alta performance geram calor extremo. O desafio consiste em monitorar limites seguros e projetar um controle inteligente via equações de estabilização térmica exponenciais.</p>
+                <h4 class="font-bold text-gray-800 mt-2">Diferenciais da Versão Industrial:</h4>
+                <ul class="list-disc pl-5 space-y-1">
+                    <li>Código estruturado de forma modular e escalável.</li>
+                    <li>Previsão de pico térmico e alertas automáticos de segurança.</li>
+                    <li>Dashboard interativo pronto para integração futura com machine learning e sensores físicos.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-trelicas" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 overflow-y-auto flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-3xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 relative">
+            <button onclick="toggleModal('modal-trelicas')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4"><i class="fa-solid fa-network-wired text-green-500 mr-2"></i>Análise de Treliças Plana</h3>
+            <div class="prose max-w-none text-gray-600 text-sm space-y-4">
+                <p><strong>Escopo:</strong> O projeto realiza o cálculo das reações e forças internas nas barras de estruturas isostáticas lineares.</p>
+                <h4 class="font-bold text-gray-800">Trecho do Algoritmo de Resolução (Gauss-Jordan manual):</h4>
+                <pre class="code-block p-4 rounded-lg text-xs overflow-x-auto"><code>def resolver_gauss(matriz_a, vetor_b):
+    m = np.hstack([matriz_a, vetor_b.reshape(-1, 1)])
+    n = len(vetor_b)
+    for i in range(n):
+        pivo = m[i, i]
+        m[i] = m[i] / pivo
+        for j in range(n):
+            if i != j:
+                m[j] = m[j] - m[j, i] * m[i]
+    return m[:, -1]</code></pre>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-agua" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 overflow-y-auto flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-3xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 relative">
+            <button onclick="toggleModal('modal-agua')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4"><i class="fa-solid fa-droplet text-cyan-500 mr-2"></i>Análise de Abastecimento</h3>
+            <div class="prose max-w-none text-gray-600 text-sm space-y-4">
+                <p>Análise de estabilidade operacional hídrica por bairros, avaliando automaticamente o risco de desabastecimento, perdas de tubulação e custos financeiros de bombeamento.</p>
+                <p><strong>Resultados Automatizados:</strong> Identificação dinâmica do bairro mais crítico (ex: Jardim Azul/Vila Nova) e exportação para relatórios consolidados em Word (.docx).</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-llm" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 overflow-y-auto flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-3xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 relative">
+            <button onclick="toggleModal('modal-llm')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4"><i class="fa-solid fa-chart-pie text-purple-500 mr-2"></i>Avaliação Crítica de Ferramentas IA</h3>
+            <div class="prose max-w-none text-gray-600 text-sm space-y-4">
+                <p>Estudo focado nos impactos de engenharia de software comparando as respostas estruturadas por ferramentas como ChatGPT, Claude e Copilot.</p>
+                <p><strong>Conclusões obtidas:</strong> Destaca-se a importância da modularização para permitir rotinas de manutenção mais simples, testes unitários isolados de cada função e maior clareza de escopo sem depender de variáveis globais.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-acessibilidade" class="hidden fixed inset-0 z-50 bg-black bg-opacity-50 overflow-y-auto flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-3xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 relative">
+            <button onclick="toggleModal('modal-acessibilidade')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4"><i class="fa-solid fa-eye text-orange-500 mr-2"></i>Acessibilidade Integrada</h3>
+            <div class="prose max-w-none text-gray-600 text-sm space-y-4">
+                <p>Estudo e prototipagem desenvolvida para otimizar portais digitais (como o Alegrete.org), focando em inclusão e facilidade de acesso.</p>
+                <h4 class="font-bold text-gray-800">Recursos Desenvolvidos:</h4>
+                <ul class="list-disc pl-5 space-y-1">
+                    <li>Tradução automatizada de conteúdo baseada no idioma detectado no sistema do usuário.</li>
+                    <li>Widget inteligente de leitura em voz alta com parâmetros ajustáveis de velocidade, volume e pausa.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleModal(id) {
+            const modal = document.getElementById(id);
+            if (modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            } else {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+        }
+    </script>
+</body>
+</html>
